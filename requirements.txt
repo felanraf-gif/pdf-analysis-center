@@ -1,0 +1,2 @@
+# Python runtime dependency
+PySide6==6.12.0

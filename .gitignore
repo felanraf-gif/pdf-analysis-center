@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration and generated output
+.env
+.env.*
+!.env.example
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Unrelated local projects and archives
+/linux-malware-detect/
+/maldetect-current.tar.gz
+/lab02_controlled.pdf
+
+# Keep only the PDFiD tool files required by this application
+/tools/*
+!/tools/pdfid.py
+!/tools/pdfid.ini
