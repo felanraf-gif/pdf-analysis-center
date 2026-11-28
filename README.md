@@ -22,6 +22,19 @@ Lokalna aplikacja desktopowa w Pythonie do statycznej analizy bezpieczeństwa do
 - HTML jest samodzielny, bez JavaScript i zasobów zewnętrznych; dane wejściowe są escapowane;
 - to narzędzie triage, nie pełny walidator PDF ani werdykt malware. Brak detekcji nie dowodzi bezpieczeństwa pliku.
 
+## Pobranie kodu
+
+Wydanie: [PDF Analysis Center v0.1.0](https://github.com/felanraf-gif/pdf-analysis-center/releases/tag/v0.1.0).
+
+Na stronie wydania wybierz **Source code (ZIP)** lub **Source code (tar.gz)**. Są to archiwa kodu źródłowego generowane przez GitHub; projekt nie udostępnia obecnie gotowego instalatora.
+
+Alternatywnie sklonuj repozytorium:
+
+```bash
+git clone https://github.com/felanraf-gif/pdf-analysis-center.git
+cd pdf-analysis-center
+```
+
 ## Wymagania
 
 Ubuntu 24.04, Python 3.12, qpdf, Poppler Utils (`pdfinfo`), ClamAV, PDFiD 0.2.10 (dołączony) i PySide6.
@@ -54,9 +67,9 @@ pdf_analysis_center/
   gui/          # interfejs PySide6
   reporting/    # JSON, HTML, bezpieczny eksport
   app.py        # punkt wejścia
- tests/         # testy regresyjne
- tools/         # wymagane pliki PDFiD
- lab03/         # próbki i dokumentacja kontrolowanych testów
+tests/          # testy regresyjne
+tools/          # wymagane pliki PDFiD
+lab03/          # próbki i dokumentacja kontrolowanych testów
 ```
 
 ## Licencja
