@@ -55,9 +55,19 @@ PYTHONPATH=. QT_QPA_PLATFORM=offscreen .venv/bin/python -m pytest -q
 
 ## Wyniki walidacji
 
-- **100 testów zaliczonych** (`pytest -q`, 2026-11-28).
+- **100 testów zaliczonych** (`pytest -q`, 2026-11-28; wynik zapisany w dokumentacji wydania).
 - Testy obejmują silnik analizy, GUI, eksport JSON/HTML i serializację.
 - W repozytorium `lab03/samples/` znajdują się cztery kontrolowane próbki syntetyczne; dokumentacja opisuje ich wyniki i ograniczenia.
+
+### Odbiór wydania na komputerze użytkownika
+
+**2026-11-28 — Ubuntu 24.04, Python 3.12, lokalne środowisko `.venv`.**
+
+- Pobranie i uruchomienie archiwum wydania `v0.1.0`.
+- Wykryto PDFiD, qpdf, pdfinfo i ClamAV.
+- Użytkownik potwierdził poprawne działanie analizy PDF oraz eksportów JSON i HTML.
+
+To potwierdza działanie głównych funkcji w środowisku użytkownika. Wyniki analizy są informacyjne i nie stanowią gwarancji bezpieczeństwa badanego pliku.
 
 ## Struktura
 
